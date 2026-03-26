@@ -1,0 +1,93 @@
+{
+  "task_type": "log",
+  "result": {
+    "anomalies": [
+      "IP 10.0.0.55 has 7 failed authentication attempts \u2013 possible brute-force attack.",
+      "IP 192.168.1.100 has 6 failed authentication attempts \u2013 possible brute-force attack.",
+      "User 'admin' executed sudo commands after 7 failed login attempts \u2013 possible privilege escalation.",
+      "IP 10.0.0.55 queried 3 domains with suspicious TLDs."
+    ],
+    "tactics": [],
+    "risk_level": "critical",
+    "explanation": "LLM unavailable \u2013 rule-based results only.",
+    "log_refs": [],
+    "_metadata": {
+      "total_entries_parsed": 19,
+      "rule_based_anomalies": [
+        {
+          "type": "ssh_brute_force",
+          "severity": "high",
+          "source_ip": "10.0.0.55",
+          "count": 7,
+          "log_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "description": "IP 10.0.0.55 has 7 failed authentication attempts \u2013 possible brute-force attack."
+        },
+        {
+          "type": "ssh_brute_force",
+          "severity": "high",
+          "source_ip": "192.168.1.100",
+          "count": 6,
+          "log_indices": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "description": "IP 192.168.1.100 has 6 failed authentication attempts \u2013 possible brute-force attack."
+        },
+        {
+          "type": "privilege_escalation",
+          "severity": "critical",
+          "user": "admin",
+          "failed_auth_count": 7,
+          "sudo_count": 2,
+          "log_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "description": "User 'admin' executed sudo commands after 7 failed login attempts \u2013 possible privilege escalation."
+        },
+        {
+          "type": "abnormal_dns",
+          "severity": "medium",
+          "source_ip": "10.0.0.55",
+          "suspicious_domains": [
+            "malware-c2.evil.tk",
+            "exfil-data.bad.xyz",
+            "phishing-kit.malicious.ml"
+          ],
+          "description": "IP 10.0.0.55 queried 3 domains with suspicious TLDs."
+        }
+      ],
+      "memory_snapshot": {
+        "failed_auth:10.0.0.55": 7,
+        "failed_auth_user:admin": 7,
+        "sudo:admin": 2,
+        "failed_auth:192.168.1.100": 6,
+        "failed_auth_user:test": 1,
+        "failed_auth_user:guest": 1,
+        "failed_auth_user:root": 1,
+        "failed_auth_user:oracle": 1,
+        "failed_auth_user:postgres": 1,
+        "failed_auth_user:mysql": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+Mar 15 10:22:01 server sshd[1234]: Failed password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:22:03 server sshd[1235]: Failed password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:22:05 server sshd[1236]: Failed password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:22:07 server sshd[1237]: Failed password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:22:09 server sshd[1238]: Failed password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:22:11 server sshd[1239]: Failed password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:22:13 server sshd[1240]: Failed password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:22:15 server sshd[1241]: Accepted password for admin from 10.0.0.55 port 22 ssh2
+Mar 15 10:23:00 server sudo: admin : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=/bin/bash
+Mar 15 10:23:30 server sudo: admin : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Mar 15 10:25:00 server sshd[1300]: Failed password for invalid user test from 192.168.1.100 port 22 ssh2
+Mar 15 10:25:02 server sshd[1301]: Failed password for invalid user guest from 192.168.1.100 port 22 ssh2
+Mar 15 10:25:04 server sshd[1302]: Failed password for invalid user root from 192.168.1.100 port 22 ssh2
+Mar 15 10:25:06 server sshd[1303]: Failed password for invalid user oracle from 192.168.1.100 port 22 ssh2
+Mar 15 10:25:08 server sshd[1304]: Failed password for invalid user postgres from 192.168.1.100 port 22 ssh2
+Mar 15 10:25:10 server sshd[1305]: Failed password for invalid user mysql from 192.168.1.100 port 22 ssh2
+Mar 15 10:30:00 server dnsmasq[500]: query[A] malware-c2.evil.tk from 10.0.0.55
+Mar 15 10:30:05 server dnsmasq[500]: query[A] exfil-data.bad.xyz from 10.0.0.55
+Mar 15 10:30:10 server dnsmasq[500]: query[A] phishing-kit.malicious.ml from 10.0.0.55
